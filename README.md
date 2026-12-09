@@ -1,7 +1,7 @@
 # Zero-shot Prompts for Hospital Operations 
 **Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School 
 | Day 1 
-**Author:** [Your Name] 
+**Author:** [Nishtha] 
  
 ## The idea 
 A zero-shot prompt gives the AI no examples, so the instructions must be very 
@@ -10,11 +10,11 @@ clear. I used the R-T-C-F-C pattern: Role, Task, Context, Format, Constraints.
 ## The five tasks 
 | Task | Weak score | Strong score | 
 |---|---|---| 
-| Explain bed occupancy rate to front-desk staff | [ ]/5 | [ ]/5 | 
-| Summarise a NABH news paragraph | [ ]/5 | [ ]/5 | 
-| Classify a patient complaint | [ ]/5 | [ ]/5 | 
-| Translate a fasting instruction to Hindi or Punjabi | [ ]/5 | [ ]/5 | 
-| Email a TPA about a delayed claim | [ ]/5 | [ ]/5 | 
+| Explain bed occupancy rate to front-desk staff | [1 ]/5 | [4 ]/5 | 
+| Summarise a NABH news paragraph | [ 4]/5 | [ 3]/5 | 
+| Classify a patient complaint | [ 3]/5 | [4]/5 | 
+| Translate a fasting instruction to Hindi or Punjabi | [4 ]/5 | [5 ]/5 | 
+| Email a TPA about a delayed claim | [ 2]/5 | [ 4]/5 | 
  
 ## Best prompt (example) 
 > [Paste your best strong prompt here] 
